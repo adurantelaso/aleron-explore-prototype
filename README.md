@@ -4,7 +4,7 @@ A clickable prototype of User Story 0: exploring Aleron MD as a product and buil
 
 **Live:** https://adurantelaso.github.io/aleron-explore-prototype/
 
-Dr. Sonal Chandra and Courtney Brooks are Aleron's team. They appear only with what's true, and their bios and photos are still to come. Their words in the simulated visit, recaps and replies are prototype script, not theirs. Everyone else is fictional: the demo prospect, Nina Alvarez and Owen Park, the lab values and the starting point. The How it works photographs are AI-generated, and nobody pictured exists. The Learn articles are drafts for physician review: general education, not medical advice. Prices other than membership and the terms are placeholders.
+Dr. Sonal Chandra and Courtney Brooks are Aleron's team, shown only with what's true: Dr. Chandra's photo came from the team and her profile from her practice's page, and Courtney's bio and photo are still to come. Their words in the simulated visit, recaps and replies are prototype script, not theirs. Everyone else is fictional: the demo prospect, Nina Alvarez and Owen Park, the lab values and the starting point. The How it works photographs are AI-generated, and nobody pictured exists. The Learn articles are drafts for physician review: general education, not medical advice. Prices other than membership and the terms are placeholders.
 
 Nothing is sent anywhere: calls, payment, email and texts are simulated. Your clicks are saved only in your own browser; **Demo → Reset demo** (bottom left) starts over, **Demo** jumps to any step, and **Inbox** shows the simulated email and texts.
 

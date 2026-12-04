@@ -1,10 +1,12 @@
 # Aleron MD · Before you join (prototype)
 
-A clickable prototype of User Story 0: exploring Aleron MD as a product and building trust before joining. A prospective member learns how the care works and what credentials the physicians hold, meets the care team, books a free call with a member advisor, tries a paid starting point with a physician, gets a personal follow-up, reads exactly what the $5,000 membership includes and doesn't, and joins when ready.
+A clickable prototype of User Story 0: exploring Aleron MD as a product and building trust before joining. A prospective member sees the promise (are my risks for critical diseases understood and going down, and do I feel better), learns how the care works, meets Dr. Chandra and the team, reads answers to common questions such as GLP-1s, books a free call with the member advisor, walks through a paid starting point with Dr. Chandra from booking to her written note, gets a personal follow-up, reads exactly what the $5,000 membership includes and doesn't, and joins when ready.
 
 **Live:** https://adurantelaso.github.io/aleron-explore-prototype/
 
-Everything here is fictional. The care team, their credentials, the prices other than membership, the terms and the lab values are placeholders, and nothing is sent anywhere: calls, payment, email and texts are simulated. Your clicks are saved only in your own browser; **Demo → Reset demo** (bottom left) starts over, **Demo** jumps to any step, and **Inbox** shows the simulated email and texts.
+Dr. Sonal Chandra and Courtney Brooks are Aleron's team. They appear only with what's true, and their bios and photos are still to come. Their words in the simulated visit, recaps and replies are prototype script, not theirs. Everyone else is fictional: the demo prospect, Nina Alvarez and Owen Park, the lab values and the starting point. The How it works photographs are AI-generated, and nobody pictured exists. The Learn articles are drafts for physician review: general education, not medical advice. Prices other than membership and the terms are placeholders.
+
+Nothing is sent anywhere: calls, payment, email and texts are simulated. Your clicks are saved only in your own browser; **Demo → Reset demo** (bottom left) starts over, **Demo** jumps to any step, and **Inbox** shows the simulated email and texts.
 
 Joining hands off to the onboarding prototype: https://adurantelaso.github.io/aleron-onboarding-prototype/
 
